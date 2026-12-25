@@ -1,0 +1,9 @@
+
+ultralytics
+opencv-python-headless
+numpy
+streamlit
+pillow
+pandas
+streamlit-webrtc
+streamlit-option-menu
