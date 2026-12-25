@@ -9,6 +9,14 @@ An AI-powered traffic monitoring project that detects and tracks vehicles in tra
 
 ---
 
+## 🌐 Live Demo
+
+**Try the deployed Smart Traffic Intelligence System here:**
+
+👉 [Open Live Website](https://smart-traffic-intelligence.streamlit.app/)
+
+**Source Code:** [GitHub Repository](https://github.com/ramkrishnag28/smart-traffic-intelligence)
+
 ## Features
 
 - **Vehicle detection:** Detects cars, motorcycles, buses, and trucks using YOLOv8.
